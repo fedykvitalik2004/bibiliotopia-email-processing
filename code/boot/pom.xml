@@ -51,7 +51,7 @@
                 <version>3.5.3</version>
                 <executions>
                     <execution>
-                        <id>integration-tests</id>
+                        <id>default</id>
                         <goals>
                             <goal>integration-test</goal>
                             <goal>verify</goal>
@@ -82,10 +82,18 @@
                     <execution>
                         <id>aggregate-integration-test-coverage</id>
                         <phase>verify</phase>
-                        <goals><goal>report-aggregate</goal></goals>
+                        <goals>
+                            <goal>report-aggregate</goal>
+                        </goals>
                         <configuration>
                             <includeCurrentProject>true</includeCurrentProject>
-                            <dataFileIncludes><dataFileInclude>**/jacoco-integration.exec</dataFileInclude></dataFileIncludes>
+                            <dataFileIncludes>
+                                <dataFileInclude>**/jacoco-integration.exec</dataFileInclude>
+                            </dataFileIncludes>
+                            <excludes>
+                                <exclude>org/vitalii/fedyk/application/**</exclude>
+                                <exclude>org/vitalii/fedyk/domain/**</exclude>
+                            </excludes>
                             <outputDirectory>${project.build.directory}/site/jacoco-integration-aggregate</outputDirectory>
                         </configuration>
                     </execution>

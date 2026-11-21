@@ -4,7 +4,7 @@ import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.boot.context.properties.EnableConfigurationProperties;
 import org.springframework.scheduling.annotation.EnableScheduling;
-import org.vitalii.fedyk.sqs.properties.AwsMainProperties;
+import org.vitalii.fedyk.infrastructure.sqs.properties.AwsMainProperties;
 
 @SpringBootApplication
 @EnableConfigurationProperties(AwsMainProperties.class)

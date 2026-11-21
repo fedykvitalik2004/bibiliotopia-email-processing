@@ -18,7 +18,7 @@ Run only unit tests:
 ./mvnw clean verify -DskipITs
 ```
 
-JaCoCo writes per-module reports under each module's `target/site/jacoco-unit` and `target/site/jacoco-integration` directories. Aggregate reports are generated under `boot/target/site/jacoco-unit-aggregate` and `boot/target/site/jacoco-integration-aggregate`.
+JaCoCo writes per-module reports under each module's `target/site/jacoco-unit` and `target/site/jacoco-integration` directories. Aggregate reports are generated under `boot/target/site/jacoco-unit-aggregate` and `boot/target/site/jacoco-integration-aggregate`. The integration report excludes application and domain namespaces.
 
 ## SonarQube
 

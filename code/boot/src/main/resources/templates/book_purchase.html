@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html
-        th:with="dir=${T(org.vitalii.fedyk.currency.utils.LocaleUtils).getLocationDirection(#locale.language)}"
+        th:with="dir=${T(org.vitalii.fedyk.infrastructure.currency.utils.LocaleUtils).getLocationDirection(#locale.language)}"
         th:lang="${#locale.language}"
         th:dir="${dir}"
         xmlns:th="http://www.thymeleaf.org">

@@ -56,7 +56,7 @@ jobs:
 
           reports = [
               ("Unit test coverage (all modules)", Path("code/boot/target/site/jacoco-unit-aggregate/jacoco.xml")),
-              ("Integration test coverage (all modules)", Path("code/boot/target/site/jacoco-integration-aggregate/jacoco.xml")),
+              ("Integration test coverage (boot + infrastructure)", Path("code/boot/target/site/jacoco-integration-aggregate/jacoco.xml")),
           ]
           labels = {
               "INSTRUCTION": "Instructions",
